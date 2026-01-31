@@ -1,3 +1,6 @@
+drag and drop image compressor if the file doesnt work use the cruddyfix.bat and drop into that
+
+
 pip install Pillow
 
 
