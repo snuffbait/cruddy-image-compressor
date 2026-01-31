@@ -1,0 +1,1 @@
+# cruddy-image-compressor
